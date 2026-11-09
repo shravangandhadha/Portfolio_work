@@ -22,8 +22,8 @@ export default function Portfolio() {
       id: "letsconnect",
       title: "LetsConnect",
       category: "web",
-      description: "Full-stack event management and seat reservation dashboard with real-time occupancy calculations and CRUD operations.",
-      tech: ["Next.js", "React", "Tailwind CSS"],
+      description: "It's a Full-Stack Social Media Web Application with real-time chat, post sharing and user authentication. Main Concept is to Connect People in all over the area.",
+      tech: ["Next.js", "React", "Tailwind CSS","MySQL","MongoDB","Superbase","Vercel","Postman"],
       badge: "Featured",
       accuracy: null,
       liveUrl: "https://lets-connect-2-o.vercel.app/",
@@ -76,7 +76,7 @@ export default function Portfolio() {
     : projects.filter(p => p.category === activeTab);
 
   const copyWhatsAppMessage = async () => {
-    const message = "Hi Channaveerayya, I saw your portfolio and I need help with my final-year project.";
+    const message = "Hi, I saw your portfolio and I need help with my final-year project.";
 
     try {
       if (navigator.clipboard && window.isSecureContext) {
@@ -114,9 +114,9 @@ export default function Portfolio() {
         <div className="max-w-6xl mx-auto px-6 flex justify-between items-center">
           <a href="#" className="font-extrabold text-lg tracking-tight text-white flex items-center gap-2 group">
             <span className="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-black text-sm shadow-lg shadow-indigo-600/30 group-hover:scale-105 transition-transform">
-              C
+              CS
             </span>
-            <span>Channaveerayya<span className="text-indigo-400">.dev</span></span>
+            <span>SPARC<span className="text-indigo-400">.dev</span></span>
           </a>
 
           <nav className="hidden md:flex items-center gap-8 text-xs font-medium text-slate-400">
@@ -149,7 +149,7 @@ export default function Portfolio() {
           </h1>
 
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed max-w-xl">
-            Specialized in Next.js web applications, Python machine learning models, and custom CRUD systems designed to help students deliver standout final-year projects.
+            We Build, Deploy, and Host your Application also Specialized in Next.js web applications, Python machine learning models, and custom CRUD systems designed to help students deliver standout final-year projects, Sem assingemnts projects and also Portfolio's and Projects to increase your visibility.
           </p>
 
           <div className="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
@@ -173,7 +173,7 @@ export default function Portfolio() {
               CG
             </div>
             <div>
-              <h3 className="font-bold text-white text-base">Channaveerayya</h3>
+              <h3 className="font-bold text-white text-base">SPARC.dev</h3>
               <p className="text-xs text-slate-400">B.Tech CSE (AI & ML)</p>
             </div>
           </div>
@@ -185,12 +185,12 @@ export default function Portfolio() {
             </div>
             <div className="bg-slate-950 p-3 rounded-xl border border-slate-800">
               <span className="text-slate-500 block text-[10px] uppercase font-semibold">ML Accuracy</span>
-              <span className="font-semibold text-emerald-400">89% Model Precision</span>
+              <span className="font-semibold text-emerald-400">upto 95% Precision</span>
             </div>
           </div>
 
           <div className="space-y-2 pt-2 border-t border-slate-800 text-xs text-slate-300">
-            <div className="flex justify-between"><span className="text-slate-500">Primary Stack:</span> <span className="font-medium text-slate-200">Next.js, Python, Tailwind</span></div>
+            <div className="flex justify-between"><span className="text-slate-500">Primary Stack:</span> <span className="font-medium text-slate-200">Next.js, Python, Tailwind,ML models, Superbase,Vercel</span></div>
             <div className="flex justify-between"><span className="text-slate-500">Database:</span> <span className="font-medium text-slate-200">MySQL, SQL</span></div>
           </div>
         </div>
